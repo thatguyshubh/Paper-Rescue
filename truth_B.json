@@ -1,0 +1,152 @@
+{
+ "paper": "B",
+ "questions": [
+  {
+   "number": 1,
+   "text": "A tank holds 240 litres and is filled at 8 litres per minute. After how many minutes is the empty tank three-quarters full?",
+   "options": {
+    "A": "20",
+    "B": "22.5",
+    "C": "25",
+    "D": "30"
+   },
+   "figure": null,
+   "mustReview": false
+  },
+  {
+   "number": 2,
+   "text": "Figure 2 shows monthly rainfall in a town. In which month was the rainfall exactly twice the rainfall in March?",
+   "options": {
+    "A": "January",
+    "B": "February",
+    "C": "April",
+    "D": "May"
+   },
+   "figure": {
+    "label": "Figure 2",
+    "page": 1,
+    "box": [
+     0.06,
+     0.34,
+     0.38,
+     0.19
+    ]
+   },
+   "mustReview": false
+  },
+  {
+   "number": 3,
+   "text": "What is the value of 10^3 - 6^2 ?",
+   "options": {
+    "A": "964",
+    "B": "94",
+    "C": "988",
+    "D": "936"
+   },
+   "figure": null,
+   "mustReview": false
+  },
+  {
+   "number": 4,
+   "text": "In Figure 1, O is the centre of the circle. What fraction of the circle is shaded?",
+   "options": {
+    "A": "1/4",
+    "B": "1/5",
+    "C": "1/6",
+    "D": "1/8"
+   },
+   "figure": {
+    "label": "Figure 1",
+    "page": 1,
+    "box": [
+     0.55,
+     0.41,
+     0.24,
+     0.14
+    ]
+   },
+   "mustReview": false
+  },
+  {
+   "number": 5,
+   "text": "Meera walks from home to school at 4 km per hour and returns by the same route at 6 km per hour. The total walking time is 1 hour. What is the distance, in km, from home to school?",
+   "options": null,
+   "figure": null,
+   "mustReview": false
+  },
+  {
+   "number": 6,
+   "text": "The sum of three consecutive odd numbers is 51. What is the largest of them?",
+   "options": {
+    "A": "15",
+    "B": "17",
+    "C": "19",
+    "D": "21"
+   },
+   "figure": null,
+   "mustReview": false
+  },
+  {
+   "number": 7,
+   "text": "Using Figure 2, what was the mean monthly rainfall, in mm, over the five months?",
+   "options": null,
+   "figure": {
+    "label": "Figure 2",
+    "page": 1,
+    "box": [
+     0.06,
+     0.34,
+     0.38,
+     0.19
+    ]
+   },
+   "mustReview": false
+  },
+  {
+   "number": 8,
+   "text": "A shirt is marked at 800 rupees. A 15% discount is given, and then 5% tax is added to the reduced price. What is the final price, in rupees?",
+   "options": {
+    "A": "714",
+    "B": "720",
+    "C": "680",
+    "D": "640"
+   },
+   "figure": null,
+   "mustReview": false
+  },
+  {
+   "number": 9,
+   "text": "Figure 3 shows a straight line on a coordinate grid. What is the gradient of the line?",
+   "options": {
+    "A": "1/2",
+    "B": "2",
+    "C": "3/4",
+    "D": "-2"
+   },
+   "figure": {
+    "label": "Figure 3",
+    "page": 2,
+    "box": [
+     0.07,
+     0.32,
+     0.37,
+     0.19
+    ]
+   },
+   "mustReview": false
+  },
+  {
+   "number": 10,
+   "text": "If y = 2x^2 - 3 and x = 4, what is the value of y?",
+   "options": {
+    "A": "13",
+    "B": "29",
+    "C": "61",
+    "D": "5"
+   },
+   "figure": null,
+   "mustReview": false
+  }
+ ],
+ "missingNumbers": []
+}

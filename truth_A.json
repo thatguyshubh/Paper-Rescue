@@ -1,0 +1,152 @@
+{
+ "paper": "A",
+ "questions": [
+  {
+   "number": 1,
+   "text": "A shop sells pens at 12 rupees each and notebooks at 45 rupees each. Riya buys 5 pens and 2 notebooks. How much does she pay in total, in rupees?",
+   "options": {
+    "A": "130",
+    "B": "150",
+    "C": "165",
+    "D": "180"
+   },
+   "figure": null,
+   "mustReview": false
+  },
+  {
+   "number": 2,
+   "text": "Figure 1 shows the number of books borrowed from a library on five days. On how many days were more than 30 books borrowed?",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "4",
+    "D": "5"
+   },
+   "figure": {
+    "label": "Figure 1",
+    "page": 1,
+    "box": [
+     0.5248,
+     0.1171,
+     0.3918,
+     0.1436
+    ]
+   },
+   "mustReview": false
+  },
+  {
+   "number": 3,
+   "text": "What is the value of 2^5 + 3^2 ?",
+   "options": {
+    "A": "19",
+    "B": "16",
+    "C": "41",
+    "D": "35"
+   },
+   "figure": null,
+   "mustReview": false
+  },
+  {
+   "number": 4,
+   "text": "Using Figure 1 again, what is the difference between the highest and the lowest number of books borrowed?",
+   "options": null,
+   "figure": {
+    "label": "Figure 1",
+    "page": 1,
+    "box": [
+     0.5248,
+     0.1171,
+     0.3918,
+     0.1436
+    ]
+   },
+   "mustReview": false
+  },
+  {
+   "number": 5,
+   "text": "In the triangle in Figure 2, what is the value of x, in degrees?",
+   "options": {
+    "A": "55",
+    "B": "60",
+    "C": "65",
+    "D": "75"
+   },
+   "figure": {
+    "label": "Figure 2",
+    "page": 1,
+    "box": [
+     0.5562,
+     0.453,
+     0.1911,
+     0.1017
+    ]
+   },
+   "mustReview": false
+  },
+  {
+   "number": 6,
+   "text": "If 3x + 7 = 31, what is the value of x?",
+   "options": null,
+   "figure": null,
+   "mustReview": false
+  },
+  {
+   "number": 7,
+   "text": "A train travels 180 km in 2.5 hours. What is its average speed, in km per hour?",
+   "options": {
+    "A": "60",
+    "B": "72",
+    "C": "75",
+    "D": "90"
+   },
+   "figure": null,
+   "mustReview": false
+  },
+  {
+   "number": 8,
+   "text": "Figure 3 is a graph of distance against time for a cyclist. Between which two times was the cyclist at rest?",
+   "options": {
+    "A": "0 and 2 hours",
+    "B": "2 and 3 hours",
+    "C": "3 and 5 hours",
+    "D": "4 and 5 hours"
+   },
+   "figure": {
+    "label": "Figure 3",
+    "page": 2,
+    "box": [
+     0.0786,
+     0.2487,
+     0.3845,
+     0.1692
+    ]
+   },
+   "mustReview": false
+  },
+  {
+   "number": 9,
+   "text": "The mean of 4 numbers is 18. Three of the numbers are 12, 20 and 25. What is the fourth number?",
+   "options": {
+    "A": "15",
+    "B": "13",
+    "C": "17",
+    "D": "19"
+   },
+   "figure": null,
+   "mustReview": false
+  },
+  {
+   "number": 10,
+   "text": "Simplify (x^3)(x^4).",
+   "options": {
+    "A": "x^12",
+    "B": "2x^7",
+    "C": "x^1",
+    "D": "x^7"
+   },
+   "figure": null,
+   "mustReview": false
+  }
+ ],
+ "missingNumbers": []
+}
